@@ -1,0 +1,8 @@
+C:\Users\seain\OneDrive\Desktop\School\7. Seventh Semester\OBJECT ORIENTED P_ONLINE\OOP-JV7\FloatingCityChallenge\FloatingCityChallenge\obj\Debug\FloatingCityChallenge.csproj.AssemblyReference.cache
+C:\Users\seain\OneDrive\Desktop\School\7. Seventh Semester\OBJECT ORIENTED P_ONLINE\OOP-JV7\FloatingCityChallenge\FloatingCityChallenge\obj\Debug\FloatingCityChallenge.csproj.CoreCompileInputs.cache
+C:\Users\seain\OneDrive\Desktop\School\7. Seventh Semester\OBJECT ORIENTED P_ONLINE\OOP-JV7\FloatingCityChallenge\FloatingCityChallenge\bin\Debug\FloatingCityChallenge.exe.config
+C:\Users\seain\OneDrive\Desktop\School\7. Seventh Semester\OBJECT ORIENTED P_ONLINE\OOP-JV7\FloatingCityChallenge\FloatingCityChallenge\bin\Debug\FloatingCityChallenge.exe
+C:\Users\seain\OneDrive\Desktop\School\7. Seventh Semester\OBJECT ORIENTED P_ONLINE\OOP-JV7\FloatingCityChallenge\FloatingCityChallenge\bin\Debug\FloatingCityChallenge.pdb
+C:\Users\seain\OneDrive\Desktop\School\7. Seventh Semester\OBJECT ORIENTED P_ONLINE\OOP-JV7\FloatingCityChallenge\FloatingCityChallenge\obj\Debug\FloatingCityChallenge.exe
+C:\Users\seain\OneDrive\Desktop\School\7. Seventh Semester\OBJECT ORIENTED P_ONLINE\OOP-JV7\FloatingCityChallenge\FloatingCityChallenge\obj\Debug\FloatingCityChallenge.pdb
+C:\Users\seain\OneDrive\Desktop\School\7. Seventh Semester\OBJECT ORIENTED P_ONLINE\OOP-JV7\FloatingCityChallenge\FloatingCityChallenge\obj\Debug\FloatingCityChallenge.exe.config

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects | My Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/projects.js" defer></script>
+</head>
+<body>
+<header>
+    <div class="nav-wrap">
+        <a class="logo" href="index.html">My Portfolio</a>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="game.html">Game</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+<main>
+
+<h1>My Projects</h1>
+<p>Here are some of the projects I have worked on. You can search them up by name!!!</p>
+<div class="filter-row">
+    <input id="project-search" type="search" placeholder="Search projects..." aria-label="Search projects">
+    <select id="project-category" aria-label="Filter by category">
+        <option value="all">All categories</option>
+        <option value="html">HTML/CSS</option>
+        <option value="javascript">JavaScript</option>
+        <option value="programming">Programming</option>
+    </select>
+</div>
+<div class="grid" id="project-list">
+    <article class="card project-card" data-category="html" data-name="online course website">
+        <h2>Celestial Fun Facts</h2><p>One of my first webpages, where I learned how to insert images and the different kinds of headers and lines.</p>
+        <p><span class="tag">HTML</span></p>
+        <p><a href="projects/HTML/Celestial Fun Facts/page1.html">View Here.</a></p>
+    </article>
+
+    <article class="card project-card" data-category="programming" data-name="maze">
+        <h2>Scary Maze</h2><p>A programming project were the player has to go through a maze filled with items and ghost..</p>
+        <p><span class="tag">C#</span><span class="tag">OOP</span></p>
+        <p><a href="https://github.com/O4z1s/FinalProject_ObjectOrientedOnline_ScaryMaze">View Here.</a></p>
+    </article>
+
+    <article class="card project-card" data-category="programming" data-name="floating city challenge">
+        <h2>Floating City Challenge</h2><p>A console game concept about managing resources and developing a floating city.</p>
+        <p><span class="tag">C#</span><span class="tag">OOP</span></p>
+        <p><a href="https://github.com/O4z1s/FloatingCityChallenge">View Here.</a></p>
+    </article>
+</div>
+<p id="no-projects" class="hidden">No projects match your search.</p>
+
+</main>
+<footer>
+    <p><a href="index.html">Home</a> · <a href="projects.html">Projects</a> · <a href="contact.html">Contact</a></p>
+    <p><a href="https://github.com/O4z1s">GitHub</a></p>
+</footer>
+</body>
+</html>

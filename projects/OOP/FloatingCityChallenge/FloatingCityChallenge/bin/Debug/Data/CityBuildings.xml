@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<CitySaveData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>Cloud Haven</Name>
+  <EnergyCredits>80</EnergyCredits>
+  <DevelopmentPoints>120</DevelopmentPoints>
+  <CurrentTier>Village</CurrentTier>
+  <Buildings>
+    <SolarStation>
+      <Id>1</Id>
+      <Name>Solar Station</Name>
+      <ConstructionCost>50</ConstructionCost>
+      <EnergyProduction>20</EnergyProduction>
+      <Level>2</Level>
+    </SolarStation>
+    <SolarStation>
+      <Id>2</Id>
+      <Name>Solar Station</Name>
+      <ConstructionCost>50</ConstructionCost>
+      <EnergyProduction>20</EnergyProduction>
+      <Level>2</Level>
+    </SolarStation>
+    <SolarStation>
+      <Id>3</Id>
+      <Name>Solar Station</Name>
+      <ConstructionCost>50</ConstructionCost>
+      <EnergyProduction>20</EnergyProduction>
+      <Level>2</Level>
+    </SolarStation>
+  </Buildings>
+</CitySaveData>

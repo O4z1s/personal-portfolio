@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game | My Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/game.js" defer></script>
+</head>
+<body>
+<header>
+    <div class="nav-wrap">
+        <a class="logo" href="index.html">My Portfolio</a>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="game.html">Game</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+<main>
+
+<section class="card">
+    <p class="eyebrow">Mini JavaScript Game</p>
+    <h1>Number Guessing Game</h1>
+    <p>I'm thinking of a number from 1 to 50. Enter a guess and see if you can find it!</p>
+    <label for="guess">Your guess (1–50)</label>
+    <input id="guess" type="number" min="1" max="50" placeholder="Enter a number">
+    <button id="guess-button" type="button">Check Guess</button>
+    <button id="new-game-button" class="secondary" type="button">New Game</button>
+    <p id="game-message" class="message" aria-live="polite">Press New Game or enter your first guess to start.</p>
+    <p>Attempts: <strong id="attempts">0</strong></p>
+    <p>Best score (fewest attempts): <strong id="best-score">—</strong></p>
+</section>
+
+</main>
+<footer>
+    <p><a href="index.html">Home</a> · <a href="projects.html">Projects</a> · <a href="contact.html">Contact</a></p>
+    <p><a href="https://github.com/O4z1s">GitHub</a></p>
+</footer>
+</body>
+</html>

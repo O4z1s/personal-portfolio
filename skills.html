@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Skills | My Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+<header>
+    <div class="nav-wrap">
+        <a class="logo" href="index.html">My Portfolio</a>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="game.html">Game</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+<main>
+
+<h1>My Skills</h1>
+<p>These are some of the skills I have learned or practised. The buttons let you show one category at a time.</p>
+<div class="filter-row">
+    <button class="skill-filter" data-show="all">Show All</button>
+    <button class="skill-filter" data-show="front">Front-End</button>
+    <button class="skill-filter" data-show="programming">Programming</button>
+    <button class="skill-filter" data-show="tools">Tools</button>
+</div>
+<div class="grid">
+    <section class="card skill-card" data-category="front"><h2>Front-End Development</h2><ul><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive Design</li></ul></section>
+    <section class="card skill-card" data-category="programming"><h2>Programming Concepts</h2><ul><li>Variables and Data Types</li><li>Conditions and Loops</li><li>Functions</li><li>Arrays and Objects</li><li>Classes and Constructors</li><li>Inheritance</li><li>Static Methods</li><li>DOM Manipulation</li></ul></section>
+    <section class="card skill-card" data-category="tools"><h2>Development Tools</h2><ul><li>Visual Studio Code</li><li>Browser Developer Tools</li><li>GitHub</li><li>GitHub Pages</li></ul></section>
+</div>
+<p class="muted">Tip: Only list skills you have actually practised. You can edit these lists in skills.html.</p>
+
+</main>
+<footer>
+    <p>&copy; <span id="year"></span> YOUR FULL NAME. All rights reserved.</p>
+    <p><a href="index.html">Home</a> · <a href="projects.html">Projects</a> · <a href="contact.html">Contact</a></p>
+    <p><a href="https://github.com/YOUR-GITHUB-USERNAME">GitHub</a></p>
+</footer>
+</body>
+</html>

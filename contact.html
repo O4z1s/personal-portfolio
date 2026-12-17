@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me | My Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/validation.js" defer></script>
+</head>
+<body>
+<header>
+    <div class="nav-wrap">
+        <a class="logo" href="index.html">My Portfolio</a>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="game.html">Game</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+<main>
+
+<h1>Contact Me</h1>
+<div class="grid">
+    <section class="card">
+        <h2>My Information</h2>
+        <p><strong>Name:</strong> Hilary-Alyah Fleury</p>
+        <p><strong>Email:</strong> seain.plut@gmail.com</p>
+        <p><strong>GitHub:</strong> <a href="https://github.com/O4z1s">My GitHub</a></p>
+        <img src="images/20251020_114109.jpg" alt="image of me" class="contact-image">
+    </section>
+    <section class="card">
+        <h2>Send a Message</h2>
+        <form id="contact-form" novalidate>
+            <label for="full-name">Name</label>
+            <input id="full-name" type="text" placeholder="Your name">
+            <label for="email">Email Address</label>
+            <input id="email" type="email" placeholder="name@example.com">
+            <label for="subject">Subject</label>
+            <input id="subject" type="text" placeholder="Message subject">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Write your message"></textarea>
+            <button type="submit">Check Form</button>
+        </form>
+        <p id="form-result" aria-live="polite"></p>
+        <p class="muted">This website is only for a project, so it wont actually send me a message... Yet!!!</p>
+    </section>
+</div>
+
+</main>
+<footer>
+    <p><a href="index.html">Home</a> · <a href="projects.html">Projects</a> · <a href="contact.html">Contact</a></p>
+    <p><a href="https://github.com/O4z1s">GitHub</a></p>
+</footer>
+</body>
+</html>

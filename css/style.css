@@ -1,0 +1,165 @@
+/* Change the colours here to customize the whole website. */
+:root {
+    --main-color: #5bb9db;
+    --dark-color: #24333a;
+    --light-color: #f5f9fb;
+    --text-color: #333f44;
+    --card-color: #ffffff;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--light-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+header {
+    background: var(--dark-color);
+    color: white;
+    padding: 16px 5%;
+}
+.nav-wrap {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+}
+.logo { color: white; text-decoration: none; font-size: 1.25rem; font-weight: bold; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; }
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 7px 10px;
+    border-radius: 6px;
+}
+nav a:hover, nav a.active { background: var(--main-color); }
+main { max-width: 1100px; margin: 35px auto; padding: 0 20px; min-height: 65vh; }
+.hero {
+    background: var(--card-color);
+    border-radius: 14px;
+    padding: 45px 30px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    box-shadow: 0 4px 18px #20204012;
+}
+.avatar {
+    width: 150px;
+    height: 150px;
+    flex: 0 0 150px;
+    border-radius: 40%;
+    object-fit: cover;
+    display: block;
+    object-position: center 30%;
+}
+
+h1, h2, h3 { color: var(--dark-color); line-height: 1.25; }
+.hero h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 5px 0; }
+.eyebrow { color: var(--main-color); font-weight: bold; text-transform: uppercase; letter-spacing: 1px; }
+.button, button {
+    display: inline-block;
+    border: 0;
+    background: var(--main-color);
+    color: white;
+    padding: 11px 17px;
+    border-radius: 7px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 1rem;
+    margin: 5px 5px 5px 0;
+}
+.button.secondary { background: var(--dark-color); }
+button:hover, .button:hover { opacity: .85; }
+.section { margin-top: 35px; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.card {
+    background: var(--card-color);
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 14px #20204010;
+}
+.card h3 { margin-top: 0; }
+.tag {
+    display: inline-block;
+    background: #e9e8ff;
+    color: #3985a5;
+    padding: 4px 9px;
+    border-radius: 20px;
+    font-size: .85rem;
+    margin: 3px;
+}
+.skill-list { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+.skill-list li { background: #e8fbff; padding: 8px 12px; border-radius: 7px; }
+input, textarea, select {
+    width: 100%;
+    padding: 11px;
+    margin: 5px 0 14px;
+    border: 1px solid #c9d2d5;
+    border-radius: 6px;
+    font: inherit;
+}
+.about-image {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 10px;
+}
+.contact-image {
+    width: 250px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 10px;
+}
+textarea { min-height: 130px; resize: vertical; }
+label { font-weight: bold; }
+.message { padding: 12px; border-radius: 7px; margin: 12px 0; }
+.error { background: #ffe7e7; color: #8d1717; }
+.success { background: #e4f8e9; color: #17632b; }
+footer {
+    background: var(--dark-color);
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 45px;
+}
+footer a { color: white; margin: 0 7px; }
+.muted { color: #687379; }
+.hidden { display: none; }
+.filter-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px; }
+@media (max-width: 750px) {
+    .nav-wrap { flex-direction: column; }
+    nav { justify-content: center; }
+    .hero { flex-direction: column; text-align: center; padding: 30px 20px; }
+    .grid { grid-template-columns: 1fr; }
+    main { margin-top: 22px; }
+}
+
+body.dark {
+    --light-color: #172125;
+    --card-color: #253038;
+    --text-color: #eef2f5;
+    --dark-color: #10161a;
+}
+
+body.dark h1,
+body.dark h2,
+body.dark h3 {
+    color: #f0faff;
+}
+
+body.dark .muted {
+    color: #c4cdd2;
+}
+
+body.dark .tag,
+body.dark .skill-list li {
+    background: #36505e;
+    color: #effaff;
+}
