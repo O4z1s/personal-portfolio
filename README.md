@@ -2,7 +2,7 @@
 
 **Student name:** Hilary-Alyah Fleury  
 **Student ID:** 202330902
-**Course name:** YOUR COURSE NAME
+**Course name:** Internet Programming
 
 ## Description
 A simple, responsive personal portfolio made with HTML, CSS, and JavaScript. It includes a home page, about page, skills page, projects page, JavaScript game, and contact page.
